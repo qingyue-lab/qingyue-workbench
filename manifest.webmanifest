@@ -1,1 +1,22 @@
-{"name": "清阅商业探索工作台", "short_name": "清阅探索", "start_url": "./index.html", "display": "standalone", "background_color": "#f6f4ef", "theme_color": "#101d35", "icons": []}
+{
+  "name": "清阅商业探索工作台",
+  "short_name": "清阅探索",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f4ef",
+  "theme_color": "#101d35",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
